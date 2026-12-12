@@ -1,0 +1,41 @@
+SEI Batch 0.3.1
+===============
+Autor: Ivan Pereira Marques
+
+FINALIDADE
+Anexador de documentos externos em lote no SEI/SGB. Não calcula RAC, RAD, diárias ou centros de custos; valores extraídos são informativos. Projeto independente, sem homologação oficial do SGB.
+
+INSTALAÇÃO
+1. Desative versões anteriores em brave://extensions/ (ou chrome://extensions/ ou edge://extensions/).
+2. Extraia o ZIP. Ative o modo do desenvolvedor e selecione Carregar sem compactação.
+3. Escolha a pasta sei_batch_v0.3.1, que contém manifest.json. Atualize a página do SEI.
+4. Abra o processo correto e expanda a árvore. Clique em SEI Batch v0.3.1.
+
+USO
+Arraste ou selecione PDFs. A leitura local tenta identificar tipo, data de emissão (ou data da viagem em recibos Uber sem emissão distinta) e valor. O nome na árvore deriva do nome do arquivo. Corrija os campos amarelos; revise nível de acesso, hipótese legal e formato. O padrão nato-digital não substitui a conferência da origem documental. Não há caixa de confirmação individual nem botão de preparação sem salvar.
+
+Clique em Incluir lote no processo aberto somente se os documentos pertencerem àquele processo. O botão efetivamente salva os documentos, um a um, pelo SEI. A extensão confirma metadados, anexo e novo nó na árvore; não assina nem tramita. Progresso e tempo acumulado são medidos durante as tentativas de inclusão (não incluem leitura e revisão prévias). O valor é opcional e editável, inclusive após a confirmação de um documento, enquanto o lote não estiver em execução. Não é enviado ao SEI nem impede o salvamento. Valores em branco ou inválidos não entram na soma e ficam em branco no CSV. O relatório CSV registra arquivo, metadados, situação, número SEI, hash e horário de confirmação, quando disponíveis. O relatório pode conter dados pessoais: mantenha-o em local autorizado.
+
+INTERRUPÇÃO E RETOMADA
+Interromper não desfaz salvamento iniciado. Se ocorrer erro antes de salvar, descarte o formulário não salvo pelo botão Voltar no SEI, retorne ao mesmo processo e clique em Retomar fila; depois clique em Incluir lote. Documentos confirmados serão ignorados e verificados na árvore. Em caso de salvamento incerto, a retomada é bloqueada: exporte o relatório, confira a árvore e reimporte somente os arquivos faltantes após recarregar. A fila é mantida apenas na memória da página; não sobrevive à atualização. A prevenção de duplicidade usa hash na fila e tipo/nome na árvore visível; não é absoluta.
+
+LEITURA E PRIVACIDADE
+Não envia dados a serviços externos; apenas utiliza a interface nativa do SEI. PDFs originais não são modificados. Não há OCR; PDFs escaneados, protegidos ou com estruturas não suportadas podem exigir preenchimento manual. Documentos digitalizados exigem tratamento manual fora deste fluxo. O leitor não inventa datas; conflitos permanecem pendentes. O acesso restrito por informação pessoal é uma sugestão, não uma decisão jurídica automática. O ZIP não contém comprovantes do usuário. Instalação e utilização sujeitas às normas de TI do órgão.
+
+NOVIDADES
+- Reconhecimento do modelo municipal de NFS-e em duas páginas, com prioridade para valor líquido da nota.
+- Valor informativo editável e opcional no relatório, com total recalculado.
+- Sugestão de data do nome do arquivo quando a leitura falhar; limpeza de nomes de hotel.
+- Retirada do botão de preparação sem salvar.
+- Correção de datas dos recibos Uber impressos pelo Gmail: prioriza a data do próprio recibo, com verificação dos pagamentos.
+- Indicadores de progresso, documentos confirmados, pendências e tempo de inclusão.
+- Relatório CSV local, inclusive para lotes interrompidos.
+- Retomada controlada antes do salvamento; bloqueio de tentativa incerta.
+- Crédito discreto no rodapé e no manifesto.
+
+VALIDAÇÃO
+Leitura testada em 14 PDFs reais (nove notas fiscais e cinco recibos Uber), com datas, tipos e valores identificados. A v0.2.1 foi validada pelo usuário em lote de três documentos no SEI real. A versão 0.3.1 foi testada pelo autor.
+
+LICENÇA E CÓDIGO-FONTE
+GNU GPL versão 3 somente (GPL-3.0-only). Consulte o arquivo LICENSE.
+https://github.com/ivanpereiramarques/sei-batch

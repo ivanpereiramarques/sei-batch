@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Para citar o SEI Batch, use os dados deste arquivo."
+title: "SEI Batch"
+type: software
+version: "0.3.1"
+authors:
+  - family-names: "Marques"
+    given-names: "Ivan Pereira"
+    orcid: "https://orcid.org/0000-0001-7817-3831"
+repository-code: "https://github.com/ivanpereiramarques/sei-batch"
+license: GPL-3.0-only
+abstract: "SEI Batch é uma extensão de navegador para inclusão em lote de documentos externos no Sistema Eletrônico de Informações (SEI). A extensão lê PDFs localmente, sugere metadados para revisão e inclui os originais em sequência pelo formulário do SEI. O usuário pode acompanhar a confirmação dos documentos na árvore do processo e exportar um relatório CSV. A versão 0.3.1 foi desenvolvida para a instalação do SEI utilizada pelo Serviço Geológico do Brasil (SGB). O projeto é independente e não possui homologação oficial do SGB."
+keywords:
+  - "Sistema Eletrônico de Informações"
+  - "SEI"
+  - "gestão documental"
+  - "automação de processos"
+  - "PDF"
+  - "browser extension"

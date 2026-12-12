@@ -1,0 +1,9 @@
+# Documentos de trabalho e relatórios locais
+*.[pP][dD][fF]
+*.[cC][sS][vV]
+*.[zZ][iI][pP]
+*.log
+.env*
+node_modules/
+.DS_Store
+Thumbs.db
