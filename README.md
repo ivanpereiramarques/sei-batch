@@ -1,5 +1,7 @@
 # SEI Batch
 
+[![DOI da versão 0.3.1](https://zenodo.org/badge/DOI/10.5281/zenodo.25109814.svg)](https://doi.org/10.5281/zenodo.25109814)
+
 [**Baixar SEI Batch v0.3.1 para instalação**](https://github.com/ivanpereiramarques/sei-batch/releases/download/v0.3.1/SEI_Batch_v0.3.1.zip) · [Notas da versão](https://github.com/ivanpereiramarques/sei-batch/releases/tag/v0.3.1) · [Manual](LEIA-ME.txt)
 
 O SEI Batch é uma extensão para incluir vários PDFs como documentos externos em um processo do Sistema Eletrônico de Informações (SEI). Você revisa os dados em uma única fila. A extensão preenche o formulário do SEI, anexa o PDF original e procura o novo documento na árvore antes de passar ao seguinte.
@@ -39,8 +41,14 @@ A extensão lê os documentos no navegador. A inclusão envia os originais ao SE
 
 A fila fica na memória da página. O CSV pode conter nomes de arquivos, identificadores do processo, valores e hashes SHA-256. Guarde-o em local autorizado. Ao relatar um problema, use exemplos fictícios e remova dados de pessoas e processos.
 
-## Testes e citação
+## Testes
 
 O autor testou a versão 0.3.1. Para verificar o leitor com dados fictícios, execute `node --test tests/pdf-local.test.cjs` na raiz do repositório com Node.js 22. Os testes locais não acessam o SEI.
 
-**Ivan Pereira Marques** · [ORCID](https://orcid.org/0000-0001-7817-3831) · [Como citar](CITATION.cff) · [GNU GPL versão 3 somente](LICENSE)
+## Como citar
+
+Marques, I. P. (2026). *SEI Batch* (v0.3.1) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25109814](https://doi.org/10.5281/zenodo.25109814)
+
+Para citar o projeto como um todo, use o [DOI de todas as versões](https://doi.org/10.5281/zenodo.25109813).
+
+**Ivan Pereira Marques** · [ORCID](https://orcid.org/0000-0001-7817-3831) · [Metadados de citação](CITATION.cff) · [GNU GPL versão 3 somente](LICENSE)

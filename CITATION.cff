@@ -3,6 +3,8 @@ message: "Para citar o SEI Batch, use os dados deste arquivo."
 title: "SEI Batch"
 type: software
 version: "0.3.1"
+doi: "10.5281/zenodo.25109814"
+date-released: "2026-12-12"
 authors:
   - family-names: "Marques"
     given-names: "Ivan Pereira"
