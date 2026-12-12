@@ -4,12 +4,24 @@
 
 [**Baixar SEI Batch v0.3.1 para instalação**](https://github.com/ivanpereiramarques/sei-batch/releases/download/v0.3.1/SEI_Batch_v0.3.1.zip) · [Notas da versão](https://github.com/ivanpereiramarques/sei-batch/releases/tag/v0.3.1) · [Manual](LEIA-ME.txt)
 
-O SEI Batch é uma extensão para incluir vários PDFs como documentos externos em um processo do Sistema Eletrônico de Informações (SEI). Você revisa os dados em uma única fila. A extensão preenche o formulário do SEI, anexa o PDF original e procura o novo documento na árvore antes de passar ao seguinte.
+Órgãos públicos brasileiros usam o [Sistema Eletrônico de Informações (SEI)](https://www.gov.br/gestao/pt-br/assuntos/gestaoeinovacao/informacoes-sistemas-e-servicos-de-gestao/processo-eletronico-nacional/conteudo/SEI) para criar, assinar e encaminhar documentos em processos administrativos.
+
+O **SEI Batch** é uma extensão de navegador para incluir vários PDFs no mesmo processo. Você revisa os dados em uma única fila. A extensão preenche o formulário do SEI, anexa cada PDF original como documento externo e procura o novo documento na árvore antes de passar ao seguinte.
 
 Esta versão funciona em `https://sei.sgb.gov.br/`. O projeto é independente e não tem homologação oficial do Serviço Geológico do Brasil (SGB). Verifique as normas de TI da sua instituição antes de instalar e usar a extensão.
 
 > [!IMPORTANT]
 > **Incluir lote no processo aberto** salva os documentos no SEI sem pedir confirmação para cada arquivo. Antes de clicar, confira o número do processo, todos os PDFs, os metadados e o nível de acesso. Interromper o lote não desfaz um salvamento já iniciado.
+
+## Demonstração
+
+[![SEI Batch — quatro notas fiscais em um processo. Assista à demonstração com legendas em português e inglês.](docs/sei-batch.svg)](https://ivanpereiramarques.github.io/#sei-batch)
+
+[**Assistir com legendas · 1 min 22 s**](https://ivanpereiramarques.github.io/#sei-batch) · [Baixar MP4](https://github.com/ivanpereiramarques/sei-batch/raw/refs/heads/main/docs/sei-batch.mp4) · [English subtitles](docs/sei-batch.en.vtt) · [Legendas em português](docs/sei-batch.pt-BR.vtt)
+
+O vídeo mostra a revisão de quatro notas fiscais, o preenchimento automático do formulário e a confirmação dos quatro documentos no SEI. A gravação original está em tempo real. No site, escolha as legendas em português ou inglês no player.
+
+**English** · Brazilian public agencies use SEI (*Sistema Eletrônico de Informações*, or Electronic Information System) to manage administrative case files. SEI Batch is an independent browser extension that works only on the Geological Survey of Brazil’s SEI site. The [demo with English subtitles](https://ivanpereiramarques.github.io/#sei-batch) shows how to review four invoices in one queue and file each PDF as a separate document in the same case.
 
 ## Instalação
 

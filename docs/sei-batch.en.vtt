@@ -1,0 +1,50 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:03.700 line:4%
+Open the target case in SEI.
+
+00:00:03.900 --> 00:00:09.900 line:4%
+Open SEI Batch, then select the PDFs
+or drag them onto the panel.
+
+00:00:10.700 --> 00:00:15.700 line:4%
+Review each invoice’s date, name and access level.
+Check the case number before starting.
+
+00:00:15.900 --> 00:00:21.600 line:4%
+One click starts the batch. SEI Batch opens
+the external document form for the first invoice.
+
+00:00:22.100 --> 00:00:27.500 line:4%
+The extension fills in the form
+and attaches the original PDF.
+
+00:00:28.900 --> 00:00:34.900 line:4%
+The first invoice appears in the list on the left.
+The counter on the right now reads 1/4.
+
+00:00:36.000 --> 00:00:41.900 line:4%
+Each invoice gets its own entry.
+All four belong to the same case.
+
+00:00:43.100 --> 00:00:49.000 line:4%
+The second invoice is saved. SEI Batch
+opens a new form for the third.
+
+00:00:50.500 --> 00:00:55.500 line:4%
+The status column shows which documents
+SEI has already saved.
+
+00:00:57.600 --> 00:01:03.000 line:4%
+Three invoices are now on file.
+The extension starts the last one.
+
+00:01:04.000 --> 00:01:09.700 line:4%
+SEI Batch checks the form fields
+and the attachment before saving.
+
+00:01:11.700 --> 00:01:16.000 line:4%
+All four invoices are now in the case file.
+
+00:01:16.300 --> 00:01:21.800 line:4%
+You can export the batch report as a CSV file.

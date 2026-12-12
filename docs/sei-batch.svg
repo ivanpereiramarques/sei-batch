@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">SEI Batch · 1 min 22 s</title>
+  <desc id="desc">Quatro PDFs em um processo. Four PDFs in one case file.</desc>
+  <rect width="1280" height="720" fill="#143f37"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="84" y="230" font-size="116" font-weight="700" letter-spacing="-4" fill="#fff">SEI Batch</text>
+    <text x="88" y="327" font-size="51" font-weight="600" fill="#f5f8f3">Inclusão de PDFs em lote</text>
+    <text x="88" y="396" font-size="47" fill="#abe3bb">Batch PDF upload</text>
+    <circle cx="134" cy="535" r="47" fill="#abe3bb"/>
+    <path d="M123 514l32 21-32 21Z" fill="#143f37"/>
+    <text x="210" y="548" font-size="39" font-weight="600" fill="#fff">01:22</text>
+    <text x="342" y="548" font-size="34" fill="#cee3da">PT / EN</text>
+    <g transform="translate(764 128)">
+      <path d="M0 26Q0 0 26 0H132Q145 0 156 12L190 48H416Q442 48 442 74V433Q442 461 414 461H28Q0 461 0 433Z" fill="#91c7a5"/>
+      <rect y="70" width="442" height="391" rx="27" fill="#e7f0e9"/>
+      <g id="file" transform="translate(26 93)">
+        <rect width="390" height="76" rx="12" fill="#fff"/>
+        <path d="M22 17h25l12 12v30H22Z" fill="#dceadf"/>
+        <path d="M47 17v12h12" fill="#91c7a5"/>
+        <text x="77" y="49" font-size="31" font-weight="600" fill="#143f37">PDF</text>
+        <path d="M166 38H293" stroke="#c6dcd1" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="345" cy="38" r="22" fill="#276449"/>
+        <path d="M335 38l7 7 13-15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <use href="#file" y="90"/>
+      <use href="#file" y="180"/>
+      <use href="#file" y="270"/>
+    </g>
+  </g>
+</svg>
